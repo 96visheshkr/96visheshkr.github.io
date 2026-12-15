@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vishesh Kumar, Product</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e4f3f8);--card:light-dark(#ffffff,#0c3242);--line:light-dark(#b9dbe6,#1d4b5c);--mute:light-dark(#3e5d69,#9cc0cc);--hot:#ff2e7e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+a{color:inherit}.small{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.intro h1{font-size:clamp(34px,5vw,52px);max-width:16ch;text-wrap:balance}
+.intro .role{font-weight:600;margin:10px 0 0}
+.intro p{max-width:66ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;padding:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+.facts b{font-family:"Space Grotesk",sans-serif}
+.nav{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;font-weight:600}
+</style>
+<section class="band intro"><div class="wrap">
+<h1>Vishesh Kumar builds AI and platform products, and prototypes them himself.</h1>
+<p class="role">Product Manager, RingCentral · ex-PowerSchool · Bangalore</p>
+<p>7+ years in B2B SaaS, including 6.5+ years in product management. I research problems with customers, design and prototype solutions myself, test them before engineering builds, and stay close to engineering through launch and adoption.</p>
+<ul class="facts"><li><b>700K+</b> conversations a month on the platform I own</li><li><b>50%+</b> more first-time successful submissions</li><li><b>15 → 6</b> screens in a redesigned workflow</li><li><b>3</b> working AI prototypes and a clickable Figma flow below</li></ul>
+<nav class="nav"><a href="#prototypes">Prototypes</a><a href="#shipped">Shipped work</a><a href="#how">How I work</a><a href="#contact">Contact</a></nav>
+</div></section>
+
+<style>
+.proto{display:grid;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,30px)}
+.card h3{font-size:clamp(22px,2.6vw,28px)}
+.card .kick{font-size:14px;font-weight:600;color:var(--mute);margin-bottom:6px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;padding:0;list-style:none;counter-reset:s}
+.flow li{counter-increment:s;border:2px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px;font-weight:600;background:var(--bg)}
+.flow li::before{content:counter(s)". ";color:var(--hot)}
+.flow li.h{border-color:var(--hot)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cols h4{margin:0 0 4px;font-size:15px}.cols p{margin:0;font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;margin-top:16px}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.btn:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="prototypes" style="padding-top:0"><div class="wrap">
+<h2 style="font-size:30px;margin-bottom:6px">Prototypes and designs I built myself</h2>
+<p class="small" style="margin:0 0 18px">Built with Claude, using made-up companies or simulated data. Nothing here comes from an employer.</p>
+<div class="proto">
+
+<article class="card">
+<div class="kick">Multi-agent AI · procurement</div>
+<h3>Sourcing Desk: AI agents negotiating with suppliers</h3>
+<ul class="flow"><li>Analyst agent compares quotes with tools</li><li>Negotiator agent drafts an offer</li><li>Code guardrail checks policy</li><li class="h">Human approves</li><li>Supplier agent replies</li><li>Scorecard</li></ul>
+<div class="cols">
+<div><h4>Problem</h4><p>Can a team of AI agents negotiate on a buyer's behalf without leaking competitor prices, breaking policy, or acting without a person's say?</p></div>
+<div><h4>Design choices</h4><p>The guardrail is code, not another model, so a policy breach is blocked the same way every time. The supplier's lowest price is enforced in code too. Every message and the final award need human approval.</p></div>
+<div><h4>How I tested it</h4><p>A fixed scorecard checks every run: budget, delivery, competitor leaks, approvals, rounds used and savings. The recorded run shows a leaked draft being blocked and rewritten.</p></div>
+</div>
+<a class="btn" href="https://claude.ai/artifact/SHgeLPGJ9t7huCFGvEorg4">Open the live demo</a>
+</article>
+
+<article class="card">
+<div class="kick">AI support agent · evaluation</div>
+<h3>Kestrel Air: an AI airline support agent</h3>
+<ul class="flow"><li>Customer asks</li><li>Agent checks a 12-policy knowledge base</li><li>Agent calls booking tools</li><li class="h">Answer graded against a golden dataset</li></ul>
+<div class="cols">
+<div><h4>Problem</h4><p>Support agents built on AI often sound right while being wrong. I wanted to see what actually makes one trustworthy.</p></div>
+<div><h4>Design choices</h4><p>The agent is grounded in a written policy knowledge base, calls tools for booking actions, and refuses requests the policies do not allow.</p></div>
+<div><h4>How I tested it</h4><p>A 20-case golden dataset compares grounded and ungrounded answers, checks refusals and tool use, and removes prompt rules one at a time to see which ones drive quality.</p></div>
+</div>
+<a class="btn" href="https://claude.ai/artifact/57pHo5ksY2WwysZxPW4wxy">Open the live demo</a>
+</article>
+
+<article class="card">
+<div class="kick">AI that writes code · integrations · Figma flow</div>
+<h3>AI Integration Builder: connect any SaaS app from its API docs</h3>
+<ul class="flow"><li>AI reads the API docs</li><li>AI writes a specification with sources</li><li>AI writes the connector on a fixed template</li><li>Safety scan</li><li>Practice run, then a 50-record preview</li><li class="h">Customer approves</li></ul>
+<div class="cols">
+<div><h4>Problem</h4><p>Every new app integration needs an engineer, because every API works differently. Can AI write the connector while the customer stays in control of what goes live?</p></div>
+<div><h4>Design choices</h4><p>AI builds, the customer approves. The AI never gets the keys: a human-written template owns the risky parts, like retries, rate limits and allowed websites, and only allows read-only calls. Every AI claim shows the quote from the docs it came from.</p></div>
+<div><h4>How I tested it</h4><p>A safety scan blocks write calls, other websites and hard-coded secrets before anything runs. A practice run uses simulated data with 250 users and a rate-limit error. Failures go back to the AI to fix, up to 3 attempts.</p></div>
+</div>
+<a class="btn" href="https://claude.ai/artifact/PP3GiZgPesiPPTNMVB3hNG">Open the live demo</a>
+<a class="btn ghost" href="https://www.figma.com/proto/Sd3hIPpoczIzWC7oA2aDAO/AI-Integration-Builder?node-id=3-3&amp;starting-point-node-id=3%3A3">Click through the Figma prototype</a>
+<a class="btn ghost" href="https://www.figma.com/design/Sd3hIPpoczIzWC7oA2aDAO/AI-Integration-Builder?node-id=3-2">See the Figma screens</a>
+</article>
+
+</div></div></section>
+
+<style>
+.ship{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ship .card h3{font-size:21px;margin-bottom:6px}
+.ship .res{font-family:"Space Grotesk",sans-serif;font-size:26px;font-weight:700;color:var(--hot);margin:10px 0 4px}
+.ship p{margin:6px 0 0;font-size:15px}
+@media(max-width:760px){.ship{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="shipped" style="padding-top:0"><div class="wrap">
+<h2 style="font-size:30px;margin-bottom:6px">Shipped work</h2>
+<p class="small" style="margin:0 0 18px">Summaries only, with no confidential detail. Happy to walk through any of these in a conversation.</p>
+<div class="ship">
+<article class="card"><h3>Publish Selection, PowerSchool</h3><p><b>Problem:</b> user groups told me any small data change forced districts to republish every record, which took almost a day for large districts.</p><p><b>Solution:</b> publish only the selected records, with duplicate checks as a guardrail.</p><div class="res">A day → minutes</div><p>Stuck-queue support cases fell by 80%+, and cloud operations no longer had to allocate costly extra memory.</p></article>
+<article class="card"><h3>Legacy reporting migration, PowerSchool</h3><p><b>Problem:</b> 400+ school districts relied on legacy flat-file compliance reports.</p><p><b>Solution:</b> moved reporting to API-based data exchange, redesigned the workflow and retired every legacy report.</p><div class="res">15 → 6 screens</div><p>Validation rules increased first-time successful state submissions by 50%+.</p></article>
+<article class="card"><h3>AI that helps agents, RingCentral</h3><p><b>Problem:</b> contact center agents and reviewers spend time on repetitive reading and handling.</p><p><b>Solution:</b> agent assist, quality management and LLM-generated escalation summaries, plus an AI agent with human review gates before changes apply.</p><div class="res">20% faster</div><p>Time-to-market for AI capabilities, each taken through customer betas to general availability.</p></article>
+<article class="card"><h3>Structured messages and adaptive cards, RingCentral</h3><p><b>Problem:</b> plain-text conversations on WhatsApp and other channels were slow to resolve.</p><p><b>Solution:</b> structured messages for WhatsApp, and adaptive cards built by extending an existing API instead of a new backend.</p><div class="res">15–25% lower</div><p>Average handle time for agents.</p></article>
+</div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.steps b{display:block;font-family:"Space Grotesk",sans-serif;font-size:17px;margin-bottom:4px}
+.steps span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="how" style="padding-top:0"><div class="wrap">
+<h2 style="font-size:30px;margin-bottom:16px">How I work</h2>
+<ol class="steps">
+<li><b>Research</b><span>Talk to customers, users and internal teams; decide which problems are worth solving.</span></li>
+<li><b>Prototype</b><span>Design flows and working prototypes myself in Figma, Lovable or Claude, including the copy.</span></li>
+<li><b>Test</b><span>Put prototypes in front of users and define how success will be measured before engineering builds.</span></li>
+<li><b>Ship</b><span>Write clear specs, stay close to engineering, release through betas, and plan with sales and customer success.</span></li>
+<li><b>Measure</b><span>Answer my own questions with SQL and dashboards, and report progress against goals.</span></li>
+</ol>
+</div></section>
+
+<style>
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+</style>
+<section class="band" id="contact" style="padding-top:0"><div class="wrap">
+<div class="card"><h2 style="font-size:26px;margin-bottom:8px">Let's talk</h2>
+<p style="margin:0 0 4px">Certified Scrum Product Owner · B.Tech in Information Technology · Bangalore, open to remote.</p>
+<div class="contact"><a class="btn" href="https://www.linkedin.com/in/vishesh-kr/">Connect on LinkedIn</a><span class="small">linkedin.com/in/vishesh-kr</span></div>
+</div>
+</div></section>
+</body>
+</html>
