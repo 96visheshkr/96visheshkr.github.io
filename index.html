@@ -31,7 +31,7 @@ a{color:inherit}.small{font-size:14px;color:var(--mute)}
 <h1>Vishesh Kumar builds AI and platform products, and prototypes them himself.</h1>
 <p class="role">Product Manager, RingCentral · ex-PowerSchool · Bangalore</p>
 <p>7+ years in B2B SaaS, including 6.5+ years in product management. I research problems with customers, design and prototype solutions myself, test them before engineering builds, and stay close to engineering through launch and adoption.</p>
-<ul class="facts"><li><b>700K+</b> conversations a month on the platform I own</li><li><b>50%+</b> more first-time successful submissions</li><li><b>15 → 6</b> screens in a redesigned workflow</li><li><b>3</b> working AI prototypes and a clickable Figma flow below</li></ul>
+<ul class="facts"><li><b>700K+</b> conversations a month on the platform I own</li><li><b>50%+</b> more first-time successful submissions</li><li><b>15 → 6</b> screens in a redesigned workflow</li><li><b>4</b> working AI prototypes and a clickable Figma flow below</li></ul>
 <nav class="nav"><a href="#prototypes">Prototypes</a><a href="#shipped">Shipped work</a><a href="#how">How I work</a><a href="#contact">Contact</a></nav>
 </div></section>
 
@@ -94,6 +94,18 @@ a{color:inherit}.small{font-size:14px;color:var(--mute)}
 <a class="btn ghost" href="https://www.figma.com/design/Sd3hIPpoczIzWC7oA2aDAO/AI-Integration-Builder?node-id=3-2">See the Figma screens</a>
 </article>
 
+<article class="card">
+<div class="kick">Case management · AI for customer service</div>
+<h3>CaseLine: case management for a marketplace's support team</h3>
+<ul class="flow"><li>Queue sorted by SLA</li><li>Case moves through set lifecycle states</li><li>AI summarizes and suggests a resolution</li><li>Policy check in code</li><li class="h">Agent approves</li><li>Audit trail records every change</li></ul>
+<div class="cols">
+<div><h4>Problem</h4><p>Support teams juggle buyer and seller cases across old tools, with SLAs to hit and strict audit needs. Can AI speed up resolution without anyone losing control or the record of who decided what?</p></div>
+<div><h4>Design choices</h4><p>Cases follow a fixed set of states, so a case cannot jump from new to closed. Linked cases on the same order show as a tree. SLA breaches escalate to Tier 2 automatically. AI only suggests: policy rules in code can block it, and refunds over $500 need a supervisor.</p></div>
+<div><h4>How I tested it</h4><p>Six sample cases each test one rule: a valid refund, a return window, a refund over $500, a payout hold, a duplicate refund on a linked case, and a parcel marked delivered. The AI's suggestion is blocked in the last two.</p></div>
+</div>
+<a class="btn" href="https://claude.ai/artifact/LhnqcGybNKgYhfCyQhjWRW">Open the live demo</a>
+</article>
+
 </div></div></section>
 
 <style>
@@ -109,7 +121,7 @@ a{color:inherit}.small{font-size:14px;color:var(--mute)}
 <div class="ship">
 <article class="card"><h3>Publish Selection, PowerSchool</h3><p><b>Problem:</b> user groups told me any small data change forced districts to republish every record, which took almost a day for large districts.</p><p><b>Solution:</b> publish only the selected records, with duplicate checks as a guardrail.</p><div class="res">A day → minutes</div><p>Stuck-queue support cases fell by 80%+, and cloud operations no longer had to allocate costly extra memory.</p></article>
 <article class="card"><h3>Legacy reporting migration, PowerSchool</h3><p><b>Problem:</b> 400+ school districts relied on legacy flat-file compliance reports.</p><p><b>Solution:</b> moved reporting to API-based data exchange, redesigned the workflow and retired every legacy report.</p><div class="res">15 → 6 screens</div><p>Validation rules increased first-time successful state submissions by 50%+.</p></article>
-<article class="card"><h3>AI that helps agents, RingCentral</h3><p><b>Problem:</b> contact center agents and reviewers spend time on repetitive reading and handling.</p><p><b>Solution:</b> agent assist, quality management and LLM-generated escalation summaries, plus an AI agent with human review gates before changes apply.</p><div class="res">20% faster</div><p>Time-to-market for AI capabilities, each taken through customer betas to general availability.</p></article>
+<article class="card"><h3>AI that helps agents, RingCentral</h3><p><b>Problem:</b> contact center agents and reviewers spend time on repetitive reading and handling.</p><p><b>Solution:</b> agent assist, quality management and LLM-generated escalation summaries, plus an AI agent with human review gates before changes apply.</p><div class="res">Less manual review</div><p>Escalation summaries reduced reviewers' workload. AI capabilities went from customer beta to general availability, with 20% faster time-to-market.</p></article>
 <article class="card"><h3>Structured messages and adaptive cards, RingCentral</h3><p><b>Problem:</b> plain-text conversations on WhatsApp and other channels were slow to resolve.</p><p><b>Solution:</b> structured messages for WhatsApp, and adaptive cards built by extending an existing API instead of a new backend.</p><div class="res">15–25% lower</div><p>Average handle time for agents.</p></article>
 </div>
 </div></section>
